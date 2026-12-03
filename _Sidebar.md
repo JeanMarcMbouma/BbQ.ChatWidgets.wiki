@@ -5,3 +5,4 @@
 - [Decision workflows](Decision-workflows)
 - [Native AOT](Native-AOT)
 - [Quick reference](Quick-reference)
+- [Full documentation on GitHub Pages](https://jeanmarcmbouma.github.io/BbQ.ChatWidgets/)
