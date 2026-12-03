@@ -11,4 +11,4 @@ Add buttons, forms, reports and human review to AI conversations. Start with the
 
 [Widget gallery](https://github.com/JeanMarcMbouma/BbQ.ChatWidgets/blob/master/docs_src/widgets/GALLERY.md) · [Reporting](https://github.com/JeanMarcMbouma/BbQ.ChatWidgets/blob/master/docs_src/widgets/REPORTING.md) · [Source and samples](https://github.com/JeanMarcMbouma/BbQ.ChatWidgets)
 
-The repository is the source of truth for release-specific examples and generated API docs.
+For all guides and the generated .NET and JavaScript API references, see the [Full documentation on GitHub Pages](https://jeanmarcmbouma.github.io/BbQ.ChatWidgets/).
