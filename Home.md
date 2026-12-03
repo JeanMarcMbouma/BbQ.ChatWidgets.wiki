@@ -2,6 +2,8 @@
 
 Add buttons, forms, reports and human review to AI conversations. Start with the stack you use, then choose the workflow your application needs.
 
+![Conversation, human review, and confirmation in ChatWidgets](https://raw.githubusercontent.com/JeanMarcMbouma/BbQ.ChatWidgets/61d2a3af25ef0664ed921fff7c70adaba0d05403/docs_src/assets/chatwidgets-hero.webp)
+
 - [Installation](Installation)
 - [Getting started](Getting-started)
 - [JavaScript, React, Angular and Blazor](Integration-paths)
